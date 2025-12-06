@@ -1,0 +1,5 @@
+{
+  "name": "Hola Mundo AI",
+  "description": "An interactive application that generates and speaks greetings in different languages using Gemini AI.",
+  "requestFramePermissions": []
+}
